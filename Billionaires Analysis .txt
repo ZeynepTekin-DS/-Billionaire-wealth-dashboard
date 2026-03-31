@@ -1,0 +1,32 @@
+PROJE ADI: 📊 Küresel Milyarderler Servet Analizi ve Sektörel Dağılım Dashboard Sistemi 💰
+
+UYGULAMA LİNKİ (Hugging Face): https://huggingface.co/spaces/zeynepptkn/billionaire-wealth-dashboard
+
+PROJE ÖZETİ: 🌍 Bu çalışma, dünya üzerindeki en zengin bireylerin verilerini (servet miktarları, sektörler, ülkeler ve yaşlar) analiz ederek küresel ekonominin röntgenini çekmek amacıyla geliştirilmiştir. Veri bilimi teknikleri kullanılarak; ham veriler anlamlı istatistiksel çıktılara ve interaktif görselleştirmelere dönüştürülmüştür. Proje, hangi sektörlerin daha fazla servet ürettiğini ve servetin coğrafi odak noktalarını saniyeler içinde analiz eden yapay zeka destekli bir dashboard sunar.
+
+KULLANILAN TEKNİKLER & MODELLER:
+
+    Veri Manipülasyonu (Pandas):Ham CSV verisindeki karmaşık metinleri (dolar işaretleri, 'B' harfleri vb.) temizleyerek bilgisayarın anlayabileceği sayısal (float) formatlara dönüştürmek için kullanılmıştır.
+
+    İnteraktif Görselleştirme (Plotly Express): 📈 Durağan grafikler yerine; kullanıcıyla etkileşime giren, üzerine gelindiğinde detay veren ve yıllara göre değişimleri gösteren (Bar, Treemap, Scatter, Map) grafik sistemleri kurulmuştur.
+
+    Serileştirme (Joblib): 📦 Temizlenmiş veri setini Billionaire_data.pkl formatında paketleyerek uygulamanın daha hızlı ve hatasız çalışması sağlanmıştır.
+
+VERİ ÖN İŞLEME (PREPROCESSING):https://huggingface.co/spaces/zeynepptkn/billionaire-wealth-dashboard
+
+    Data Cleaning (Veri Temizleme): 🧹 Servet sütunundaki gereksiz karakterler ($, B, ,) temizlenmiş, eksik (NaN) değerler ayıklanarak modelin tutarlılığı artırılmıştır.
+    Feature Transformation: 🖇️ Metin tabanlı olan "Sektör" ve "Ülke" bilgileri gruplandırılarak toplam servet payları hesaplanmış, analiz için anlamlı hale getirilmiştir.
+
+ÖNEMLİ SONUÇLAR:
+
+    Sektörel Liderlik: 🏆 Analizler sonucunda Teknoloji sektörünün en yüksek bireysel servetleri yarattığı, Finans ve Yatırım sektörünün ise en fazla sayıda milyardere ev sahipliği yaptığı gözlemlenmiştir.
+    Coğrafi Hakimiyet:Elde edilen veriler, servetin büyük bir kısmının ABD ve Çin merkezli olduğunu; bu ülkelerin küresel girişimcilik ekosisteminde baskın rol oynadığını kanıtlamıştır.
+    Demografik Analiz: 📊 Yaş ve servet arasında doğrudan bir korelasyon olmadığı, her yaş grubundan girişimcinin inovasyon yoluyla zirveye tırmanabildiği saptanmıştır.
+
+NOTLAR:
+    Arayüz: 🎨 Streamlit kütüphanesi ile hazırlanan dashboard sayesinde; kullanıcılar filtreleme yapabilir, sektörel Treemap analizlerini inceleyebilir ve dünya haritası üzerinde servet yoğunluğunu görebilir.
+    Canlı Dağıtım: ☁️ Hazırlanan sistem, titreme ve donma sorunlarından arındırılmış (stabilized) şekilde Hugging Face Spaces üzerinden global erişime açılmıştır.
+
+Hazırlayan: Zeynep Tekin
+
+Tarih: 26.03.2026
